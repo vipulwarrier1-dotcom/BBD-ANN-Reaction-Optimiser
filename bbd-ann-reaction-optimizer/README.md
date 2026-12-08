@@ -1,5 +1,5 @@
 # BBD-ANN Reaction & Bioprocess Optimizer
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-url.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://your-app-url.streamlit.app](https://bbd-ann-reaction-optimiser-ombyiv2vcqenvtozvha6cf.streamlit.app/))
 
 A lightweight, pure-NumPy **Artificial Neural Network (ANN) ensemble** paired with **Box-Behnken Design (BBD)** and **Derringer–Suich desirability optimization** to model non-linear experimental response surfaces and predict optimal operating conditions—built without heavy deep-learning frameworks.
 
